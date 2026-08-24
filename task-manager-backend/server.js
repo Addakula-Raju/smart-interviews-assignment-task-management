@@ -6,7 +6,12 @@ require('dotenv').config();
 const app = express();
 
 // Middleware
-app.use(cors());
+
+app.use(cors({
+    origin: '*', // Allows requests from any frontend (like your Vercel app)
+    credentials: true
+}));
+
 app.use(express.json());
 
 // Database Connection
