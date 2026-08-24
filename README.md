@@ -1,5 +1,11 @@
 # Full-Stack Task Management System
 
+# Full-Stack Task Management System
+
+* **Live Frontend:** [View Live App](https://smart-interviews-assignment-task-ma.vercel.app/auth)
+* **Live Backend API:** [View Backend API](https://smart-interviews-assignment-task.onrender.com)
+
+
 A full-stack Task Tracker Web App built for the Smart Interviews assignment. It allows users to securely create, manage, and track tasks with a built-in analytics dashboard, sorting, filtering, and server-side pagination.
 
 ## 🚀 Tech Stack
@@ -51,4 +57,13 @@ A full-stack Task Tracker Web App built for the Smart Interviews assignment. It 
 * `GET /api/tasks/analytics` - Get total, pending, and completed task counts alongside completion percentage
 * `POST /api/tasks` - Create a new task
 * `PUT /api/tasks/:id` - Update an existing task's status
-* `DELETE /api/tasks/:id` - Delete a specific task
+* `DELETE /api/tasks/:id` - Delete a specific 
+
+
+## 📥 Clone This Repository
+
+If you want to run this project locally on your machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Addakula-Raju/smart-interviews-assignment-task-management.git](https://github.com/Addakula-Raju/smart-interviews-assignment-task-management.git)
