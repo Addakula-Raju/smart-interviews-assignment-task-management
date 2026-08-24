@@ -1,0 +1,29 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build files (Vite/React)
+dist/
+dist-ssr/
+build/
+
+# Environment Variables (CRITICAL!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
