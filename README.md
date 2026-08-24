@@ -1,6 +1,5 @@
 # Full-Stack Task Management System
 
-# Full-Stack Task Management System
 
 * **Live Frontend:** [View Live App](https://smart-interviews-assignment-task-ma.vercel.app/auth)
 * **Live Backend API:** [View Backend API](https://smart-interviews-assignment-task.onrender.com)
